@@ -156,6 +156,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .contact{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .ct{padding:18px 16px;text-decoration:none;display:block}
 
+@media (max-width:860px){
+  .contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media (max-width:540px){
+  .contact{grid-template-columns:1fr}
+}
 
 
 
